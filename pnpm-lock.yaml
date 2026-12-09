@@ -191,7 +191,7 @@ importers:
     dependencies:
       '@fontsource/manrope':
         specifier: ^5.3.0
-        version: 5.3.0
+        version: 5.3.2
       '@resvg/resvg-js':
         specifier: 2.6.2
         version: 2.6.2
@@ -201,13 +201,13 @@ importers:
         version: 0.33.1
       '@fontsource-variable/manrope':
         specifier: ^5.2.8
-        version: 5.3.0
+        version: 5.3.2
       '@fontsource-variable/playpen-sans':
         specifier: ^5.2.9
-        version: 5.3.0
+        version: 5.3.1
       '@fontsource-variable/victor-mono':
         specifier: ^5.2.8
-        version: 5.3.0
+        version: 5.3.1
       '@lucide/svelte':
         specifier: ^1.66.0
         version: 1.88.0(svelte@5.60.2)
@@ -329,17 +329,17 @@ packages:
   '@blazediff/core@1.10.0':
     resolution: {integrity: sha512-AOQff0zgR7cGsZL+4E7hVkmujoPUpm0J9xzWGWZj5wCjd3gmxESXAPfKyuzs93VdpQNFhHlBhfOjrcZ+XTERtQ==}
 
-  '@fontsource-variable/manrope@5.3.0':
-    resolution: {integrity: sha512-6D5dgokHsWDDMtmXHznKa0hK229NN+1a4BLPmUCLqcO1Pw5EEhWY5RFt0AcXnVRAljFFPfRtLkJePQj6LSsV6g==}
+  '@fontsource-variable/manrope@5.3.2':
+    resolution: {integrity: sha512-j5bkPIJfdCdwLbeqxTn+/eCWEA5MYDC47nQTQI55OaXT6JfjjeHZpSkFpVsEVHaZC9DU63RITWnw0UDoro6raw==}
 
-  '@fontsource-variable/playpen-sans@5.3.0':
-    resolution: {integrity: sha512-IoqGZSrVkaGXgD61IGkSOF0nTNmb8I4gyxZxpuHXCocAj4he5sL4oLWy1BmyiZiDv0pUeopaKQv9Q2Zpnse87Q==}
+  '@fontsource-variable/playpen-sans@5.3.1':
+    resolution: {integrity: sha512-jnQLLTn6LYfIVRD3mfzUM9TnSj7ioyFCOPclAQwoT8flRO94iRNm0oj4387IvrExv3Uk31/kESW/HN8RPseRAg==}
 
-  '@fontsource-variable/victor-mono@5.3.0':
-    resolution: {integrity: sha512-xwUwrQ17BEofW/X5jRAXKxtQ0AFaSwH2/CKq6+ZuGUTiA9pmaYchM/7RvlyNcnGjIYT67DoJZuIRp4xpMjyFEw==}
+  '@fontsource-variable/victor-mono@5.3.1':
+    resolution: {integrity: sha512-qUkk7/SsiSnyy7o+y7+P3TYg5RrlaujQXcwdNd24ktZbLP6wEycyhcZ6OvHqH0pWkPkZxfTSsmxvZUcYaTj9Tw==}
 
-  '@fontsource/manrope@5.3.0':
-    resolution: {integrity: sha512-obJ1Dv3+uCA6HlHgW8u4BGYxJR9In2HW7gjJhlflEvkrj1X1iSEwu0fToL+JYGC/FEKFfIz1sBuPduvcL2gIAA==}
+  '@fontsource/manrope@5.3.2':
+    resolution: {integrity: sha512-XoKwTV3pk08nYlKOwqAIbKeqVUvAy5pmnZU2QzV4L7Jg1V9oyhGeXK23/+OeW80BEdmssChwp+uw1Tl2FGtJDQ==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -1859,13 +1859,13 @@ snapshots:
 
   '@blazediff/core@1.10.0': {}
 
-  '@fontsource-variable/manrope@5.3.0': {}
+  '@fontsource-variable/manrope@5.3.2': {}
 
-  '@fontsource-variable/playpen-sans@5.3.0': {}
+  '@fontsource-variable/playpen-sans@5.3.1': {}
 
-  '@fontsource-variable/victor-mono@5.3.0': {}
+  '@fontsource-variable/victor-mono@5.3.1': {}
 
-  '@fontsource/manrope@5.3.0': {}
+  '@fontsource/manrope@5.3.2': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
