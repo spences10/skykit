@@ -161,11 +161,11 @@
 				{#snippet failed(error: unknown, reset: () => void)}
 					<div class="mb-11 alert alert-error">
 						<div class="flex w-full justify-between">
-							<span
-								>Failed to analyze posts: {error instanceof Error
+							<span>
+								Failed to analyze posts: {error instanceof Error
 									? error.message
-									: String(error)}</span
-							>
+									: String(error)}
+							</span>
 							<button class="btn btn-ghost" onclick={() => reset()}>
 								Try Again
 							</button>

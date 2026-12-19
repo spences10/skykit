@@ -33,9 +33,9 @@
 							{#each times as { time_range, count }}
 								<div class="flex items-center gap-1">
 									<span class="badge badge-ghost">{time_range}</span>
-									<span class="badge badge-sm badge-primary"
-										>{count}</span
-									>
+									<span class="badge badge-sm badge-primary">
+										{count}
+									</span>
 								</div>
 							{/each}
 						</div>
