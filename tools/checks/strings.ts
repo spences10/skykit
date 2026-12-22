@@ -1,5 +1,5 @@
 import { parse } from 'svelte/compiler';
-import ts from 'typescript';
+import * as ts from 'typescript/ast';
 import { walk, type Source } from './source.ts';
 
 interface MarkupNode {
@@ -55,7 +55,7 @@ export function script_strings(source: Source) {
 	const strings: { offset?: number; value: string }[] = [];
 	walk(source.ast, (node) => {
 		if (
-			ts.isStringLiteralLike(node) ||
+			ts.isStringLiteralLikeNode(node) ||
 			ts.isTemplateHead(node) ||
 			ts.isTemplateMiddle(node) ||
 			ts.isTemplateTail(node)

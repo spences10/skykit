@@ -1,4 +1,4 @@
-import ts from 'typescript';
+import * as ts from 'typescript/ast';
 import { vendored_ui } from './policy.ts';
 import {
 	finding,

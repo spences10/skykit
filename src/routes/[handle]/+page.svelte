@@ -16,13 +16,14 @@
 	} from '#lib/seo.js';
 	import { user_store } from '#lib/user-data.svelte.js';
 	import { visibility_state } from '#lib/visibility.svelte.js';
-	import { enhance } from '$app/forms';
+	import { enhance, type SubmitFunction } from '$app/forms';
 	import { afterNavigate } from '$app/navigation';
 	import { page } from '$app/state';
 	import ArrowLeft from '@lucide/svelte/icons/arrow-left';
 	import ChevronDown from '@lucide/svelte/icons/chevron-down';
 	import { Head, SchemaOrg } from 'svead';
 	import { flip } from 'svelte/animate';
+	import { fromAction } from 'svelte/attachments';
 	import { quintOut } from 'svelte/easing';
 	import { crossfade, slide } from 'svelte/transition';
 	import type { PageData } from './$types';
@@ -75,6 +76,28 @@
 		analysing = false;
 	}
 
+	const submit_analysis: SubmitFunction = () => {
+		analysing = true;
+		return async ({ update, result }) => {
+			await update();
+			if (result.type === 'success' && result.data) {
+				// Ensure result data has all required fields before updating store
+				const result_data = result.data as PageData;
+				if (
+					result_data.profile &&
+					result_data.engagement &&
+					result_data.content &&
+					result_data.temporal &&
+					result_data.network
+				) {
+					user_store.update_data(result_data);
+					analysis_complete = true;
+				}
+			}
+			analysing = false;
+		};
+	};
+
 	const handle = $derived(
 		data.profile?.handle ?? page.params.handle ?? '',
 	);
@@ -118,27 +141,7 @@
 					<form
 						method="POST"
 						action="?/analyse_all"
-						use:enhance={() => {
-							analysing = true;
-							return async ({ update, result }) => {
-								await update();
-								if (result.type === 'success' && result.data) {
-									// Ensure result data has all required fields before updating store
-									const result_data = result.data as PageData;
-									if (
-										result_data.profile &&
-										result_data.engagement &&
-										result_data.content &&
-										result_data.temporal &&
-										result_data.network
-									) {
-										user_store.update_data(result_data);
-										analysis_complete = true;
-									}
-								}
-								analysing = false;
-							};
-						}}
+						{@attach fromAction(enhance, () => submit_analysis)}
 					>
 						<button
 							class="btn btn-block btn-lg btn-primary"

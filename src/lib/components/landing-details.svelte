@@ -50,7 +50,7 @@
 	</h2>
 	<ul class="grid gap-4 sm:grid-cols-2">
 		{#each features as feature, index (feature.title)}
-			{@const Icon = icons[index]}
+			{const Icon = $derived(icons[index])}
 			<li class="card bg-base-200">
 				<div class="card-body gap-2 p-5">
 					<h3 class="flex items-center gap-2 font-semibold">

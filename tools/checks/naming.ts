@@ -1,4 +1,4 @@
-import ts from 'typescript';
+import * as ts from 'typescript/ast';
 import { external_property_names, vendored_ui } from './policy.ts';
 import {
 	finding,
@@ -36,17 +36,17 @@ export function check_naming(source: Source): Finding[] {
 				);
 		} else {
 			for (const element of name.elements)
-				if (ts.isBindingElement(element)) binding(element.name);
+				if (element.name) binding(element.name);
 		}
 	};
 	walk(source.ast, (node) => {
 		// Owned type/class members; object-literal keys often feed library APIs.
 		if (
-			(ts.isPropertySignature(node) ||
-				ts.isMethodSignature(node) ||
+			(ts.isPropertySignatureDeclaration(node) ||
+				ts.isMethodSignatureDeclaration(node) ||
 				ts.isPropertyDeclaration(node) ||
 				(ts.isMethodDeclaration(node) &&
-					ts.isClassLike(node.parent))) &&
+					ts.isClassLikeDeclaration(node.parent))) &&
 			(ts.isIdentifier(node.name) ||
 				ts.isPrivateIdentifier(node.name))
 		) {
@@ -60,7 +60,10 @@ export function check_naming(source: Source): Finding[] {
 					`Application-owned property names use snake_case (${name}). Allowlist external contract keys in policy.`,
 				);
 		}
-		if (ts.isVariableDeclaration(node) || ts.isParameter(node))
+		if (
+			ts.isVariableDeclaration(node) ||
+			ts.isParameterDeclaration(node)
+		)
 			binding(node.name);
 		if (
 			(ts.isFunctionDeclaration(node) ||

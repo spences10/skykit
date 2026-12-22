@@ -1,4 +1,8 @@
-import ts from 'typescript';
+import * as ts from 'typescript/ast';
+import { API } from 'typescript/sync';
+
+const parser = new API();
+process.once('exit', () => parser.close());
 
 export interface Finding {
 	file: string;
@@ -32,16 +36,11 @@ export function parse_source(file: string, text: string): Source {
 		}
 		script = chars.join('');
 	}
-	return {
-		file,
-		ast: ts.createSourceFile(
-			file,
-			script,
-			ts.ScriptTarget.Latest,
-			true,
-			ts.ScriptKind.TS,
-		),
-	};
+	// Only the local syntax tree is needed after parsing.
+	using parsed = parser.createSourceFile(file, script, {
+		scriptKind: ts.ScriptKind.TS,
+	});
+	return { file, ast: parsed.sourceFile };
 }
 
 export function finding(
@@ -63,5 +62,5 @@ export function finding(
 
 export function walk(node: ts.Node, visit: (node: ts.Node) => void) {
 	visit(node);
-	ts.forEachChild(node, (child) => walk(child, visit));
+	node.forEachChild((child) => walk(child, visit));
 }

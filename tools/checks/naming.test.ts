@@ -41,6 +41,7 @@ for (const source of [
 	'const { baseURL } = config;',
 	'const { user: { displayName }, ...restProps } = config;',
 	'const [firstUser] = users;',
+	'const [, secondUser] = users;',
 	'import appHelpers from "./helpers.ts";',
 	'import * as appHelpers from "./helpers.ts";',
 	'import { authFixture } from "./fixture.ts";',
