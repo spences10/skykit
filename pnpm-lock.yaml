@@ -198,7 +198,7 @@ importers:
     devDependencies:
       '@atproto/api':
         specifier: ^0.34.0
-        version: 0.34.2
+        version: 0.34.3
       '@fontsource-variable/manrope':
         specifier: ^5.2.8
         version: 5.3.2
@@ -286,8 +286,8 @@ importers:
 
 packages:
 
-  '@atproto/api@0.34.2':
-    resolution: {integrity: sha512-UpMKNqmrWV0g85uKyr3srubkq9YkjgnKy9ThARa25Im3JtoNjD7oQpmXrzOnfVfSRGH+II2lk6bl4ww1PTTWCA==}
+  '@atproto/api@0.34.3':
+    resolution: {integrity: sha512-3tNq1Fs/hMjsikrfRx6vuWeeA6Zflt/bmEWvl6vMucHtunaN8y6UvA405xWF/iWPpS8/Vk5Qu7YPqxl3oPd65w==}
     engines: {node: '>=22'}
 
   '@atproto/common-web@0.5.23':
@@ -1814,7 +1814,7 @@ packages:
 
 snapshots:
 
-  '@atproto/api@0.34.2':
+  '@atproto/api@0.34.3':
     dependencies:
       '@atproto/common-web': 0.5.23
       '@atproto/lexicon': 0.7.25
