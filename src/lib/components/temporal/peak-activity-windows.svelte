@@ -20,7 +20,11 @@
 			hours
 		</p>
 		<div class="join w-full join-vertical">
-			{#each group_by_day(user_store.data.temporal.peak_activity_windows) as [day, times]}
+			{#each
+				group_by_day(
+					user_store.data.temporal.peak_activity_windows,
+				) as [day, times]
+			}
 				<div
 					class="collapse-arrow collapse join-item border border-base-200"
 				>

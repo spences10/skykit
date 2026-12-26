@@ -75,9 +75,8 @@
 			<div class="w-full">
 				<div class="mb-2 flex justify-between text-sm">
 					<span class="text-base-content/70">
-						{number_format.format(progress.processed)} of {number_format.format(
-							progress.total,
-						)}
+						{number_format.format(progress.processed)} of
+						{number_format.format(progress.total)}
 					</span>
 					<span class="font-medium text-primary">
 						{progress_percent}%

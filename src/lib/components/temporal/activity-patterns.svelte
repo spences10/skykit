@@ -18,12 +18,15 @@
 					</div>
 				</h3>
 				<dl class="space-y-2">
-					{#each user_store.data.temporal.posting_frequency.most_active_hours.slice(0, 3) as [hour, count]}
+					{#each
+						user_store.data.temporal.posting_frequency.most_active_hours.slice(
+							0,
+							3,
+						) as [hour, count]
+					}
 						<div class="flex items-center justify-between">
 							<dt>{hour}</dt>
-							<dd class="badge badge-primary">
-								{count} posts
-							</dd>
+							<dd class="badge badge-primary">{count} posts</dd>
 						</div>
 					{/each}
 				</dl>
@@ -43,12 +46,15 @@
 					</div>
 				</h3>
 				<dl class="space-y-2">
-					{#each user_store.data.temporal.posting_frequency.most_active_days.slice(0, 3) as [day, count]}
+					{#each
+						user_store.data.temporal.posting_frequency.most_active_days.slice(
+							0,
+							3,
+						) as [day, count]
+					}
 						<div class="flex items-center justify-between">
 							<dt>{day}</dt>
-							<dd class="badge badge-secondary">
-								{count} posts
-							</dd>
+							<dd class="badge badge-secondary">{count} posts</dd>
 						</div>
 					{/each}
 				</dl>

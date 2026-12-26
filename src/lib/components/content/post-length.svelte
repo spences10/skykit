@@ -36,12 +36,15 @@
 					{user_store.data.content.most_used_hashtags[0][0]}
 				</dd>
 				<dd class="stat-desc">
-					Used {user_store.data.content.most_used_hashtags[0][1]} times
+					Used
+					{user_store.data.content.most_used_hashtags[0][1]} times
 				</dd>
 			</div>
 		{/if}
 
-		{#if user_store.data.content.media_engagement.image_posts.count > 0}
+		{#if
+			user_store.data.content.media_engagement.image_posts.count > 0
+		}
 			<div class="stat">
 				<dt class="stat-title">Media Engagement</dt>
 				<dd class="stat-value">

@@ -135,7 +135,10 @@
 		<SettingsPanel />
 		<DataNotice />
 
-		{#if !analysis_complete && (user_store.data.profile?.postsCount ?? 0) > 100}
+		{#if
+			!analysis_complete &&
+			(user_store.data.profile?.postsCount ?? 0) > 100
+		}
 			<svelte:boundary onerror={handle_analysis_error}>
 				<div class="mb-11">
 					<form
@@ -165,7 +168,8 @@
 					<div class="mb-11 alert alert-error">
 						<div class="flex w-full justify-between">
 							<span>
-								Failed to analyze posts: {error instanceof Error
+								Failed to analyze posts:
+								{error instanceof Error
 									? error.message
 									: String(error)}
 							</span>

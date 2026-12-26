@@ -91,9 +91,11 @@
 			aria-autocomplete="list"
 			aria-controls={listbox_id}
 			aria-expanded={show_list}
-			aria-activedescendant={show_list && active_index >= 0
-				? `${listbox_id}-${active_index}`
-				: undefined}
+			aria-activedescendant={
+				show_list && active_index >= 0
+					? `${listbox_id}-${active_index}`
+					: undefined
+			}
 			value={text}
 			oninput={handle_input}
 			onkeydown={handle_keydown}
@@ -112,7 +114,9 @@
 			class="btn join-item btn-primary"
 		>
 			{#if loading}
-				<span class="loading loading-spinner" aria-hidden="true"
+				<span
+					class="loading loading-spinner"
+					aria-hidden="true"
 				></span>
 			{:else}
 				<Search class="h-5 w-5" aria-hidden="true" />

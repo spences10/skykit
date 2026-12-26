@@ -108,7 +108,8 @@
 					<div>
 						<h3 class="text-lg font-bold">Too Many Follows!</h3>
 						<p class="text-sm">
-							This account follows <strong>
+							This account follows
+							<strong>
 								{follows_count.toLocaleString()}
 							</strong>
 							people, which exceeds the server limit of
@@ -138,7 +139,7 @@
 			>
 				<div>
 					<label class="label" for="days">
-						<span class="font-medium"> Inactivity Threshold </span>
+						<span class="font-medium">Inactivity Threshold</span>
 					</label>
 					<div class="join w-full sm:w-auto">
 						<input
@@ -164,7 +165,9 @@
 					aria-busy={loading}
 				>
 					{#if loading}
-						<span class="loading loading-spinner" aria-hidden="true"
+						<span
+							class="loading loading-spinner"
+							aria-hidden="true"
 						></span>
 					{/if}
 					Check Inactive Follows
@@ -194,7 +197,8 @@
 											? 'btn-primary'
 											: 'btn-ghost'}"
 										onclick={() =>
-											(inactive_state.sort_direction = 'desc')}
+											(inactive_state.sort_direction = 'desc')
+										}
 										aria-pressed={sort_direction === 'desc'}
 									>
 										Newest First
@@ -205,7 +209,8 @@
 											? 'btn-primary'
 											: 'btn-ghost'}"
 										onclick={() =>
-											(inactive_state.sort_direction = 'asc')}
+											(inactive_state.sort_direction = 'asc')
+										}
 										aria-pressed={sort_direction === 'asc'}
 									>
 										Oldest First
@@ -270,8 +275,8 @@
 										Open All Profiles ({inactive_follows.length})
 									</button>
 									<div class="stat-desc mt-2">
-										<span class="font-black">Note:</span> This will open
-										a new tab for each profile.
+										<span class="font-black">Note:</span> This will
+										open a new tab for each profile.
 									</div>
 								</div>
 							</div>

@@ -34,9 +34,8 @@
 						</div>
 					</div>
 					<div class="mt-2 text-base-content/70">
-						Total Processed: {number_format.format(
-							cache_stats?.total_processed || 0,
-						)}
+						Total Processed:
+						{number_format.format(cache_stats?.total_processed || 0)}
 					</div>
 				</div>
 			</div>

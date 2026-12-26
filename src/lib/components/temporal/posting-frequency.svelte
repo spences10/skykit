@@ -33,7 +33,8 @@
 				<dd class="stat-desc">
 					~{user_store.data.temporal.posting_frequency.posts_per_week.toFixed(
 						0,
-					)} posts per week
+					)}
+					posts per week
 				</dd>
 			</div>
 
@@ -48,8 +49,12 @@
 					)}%
 				</dd>
 				<dd class="stat-desc">
-					Over {user_store.data.temporal.posting_frequency.date_range
-						.total_days} days
+					Over
+					{
+						user_store.data.temporal.posting_frequency.date_range
+							.total_days
+					}
+					days
 				</dd>
 			</div>
 

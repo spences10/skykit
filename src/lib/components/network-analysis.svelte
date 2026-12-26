@@ -38,8 +38,11 @@
 						data-tip={`Analysis from ${new Date(user_store.data.temporal.posting_frequency.date_range.from).toLocaleDateString()} to ${new Date(user_store.data.temporal.posting_frequency.date_range.to).toLocaleDateString()}`}
 					>
 						<span class="badge badge-sm">
-							{user_store.data.temporal.posting_frequency.date_range
-								.total_days} days
+							{
+								user_store.data.temporal.posting_frequency.date_range
+									.total_days
+							}
+							days
 						</span>
 					</div>
 				{/if}
@@ -71,7 +74,12 @@
 								Most Replied To
 							</h4>
 							<dl class="space-y-2">
-								{#each user_store.data.network.interaction_network.most_replied_to.slice(0, 5) as [handle, count]}
+								{#each
+									user_store.data.network.interaction_network.most_replied_to.slice(
+										0,
+										5,
+									) as [handle, count]
+								}
 									<div class="flex items-center justify-between">
 										<dt>
 											<a
@@ -98,7 +106,12 @@
 								Most Mentioned
 							</h4>
 							<dl class="space-y-2">
-								{#each user_store.data.network.interaction_network.most_mentioned.slice(0, 5) as [handle, count]}
+								{#each
+									user_store.data.network.interaction_network.most_mentioned.slice(
+										0,
+										5,
+									) as [handle, count]
+								}
 									<div class="flex items-center justify-between">
 										<dt>
 											<a
@@ -120,7 +133,10 @@
 			</section>
 
 			<!-- Community Analysis -->
-			{#if user_store.data.network.community_detection.interaction_clusters.length > 0}
+			{#if
+				user_store.data.network.community_detection
+					.interaction_clusters.length > 0
+			}
 				<section>
 					<h3
 						class="mb-2 flex items-center gap-2 text-lg font-semibold"
@@ -134,7 +150,10 @@
 						</div>
 					</h3>
 					<div class="grid gap-4 md:grid-cols-1">
-						{#each user_store.data.network.community_detection.interaction_clusters as cluster}
+						{#each
+							user_store.data.network.community_detection
+								.interaction_clusters as cluster
+						}
 							<article class="card bg-base-200">
 								<div class="card-body">
 									<header
@@ -153,7 +172,14 @@
 											class="flex flex-wrap gap-1"
 											aria-label="Community members"
 										>
-											{#each cluster.users.slice(0, is_expanded(cluster.name) ? cluster.users.length : 15) as user}
+											{#each
+												cluster.users.slice(
+													0,
+													is_expanded(cluster.name)
+														? cluster.users.length
+														: 15,
+												) as user
+											}
 												<a
 													href={`https://bsky.app/profile/${user}`}
 													class="badge badge-outline badge-md transition-colors hover:border-primary hover:bg-primary hover:text-primary-content hover:no-underline"

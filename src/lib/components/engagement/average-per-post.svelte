@@ -41,8 +41,11 @@
 					</span>
 				</dd>
 				<dd class="stat-desc">
-					Total: {user_store.data.engagement.engagement_distribution
-						.likes.length}
+					Total:
+					{
+						user_store.data.engagement.engagement_distribution.likes
+							.length
+					}
 				</dd>
 			</div>
 
@@ -65,8 +68,11 @@
 					</span>
 				</dd>
 				<dd class="stat-desc">
-					Total: {user_store.data.engagement.engagement_distribution
-						.reposts.length}
+					Total:
+					{
+						user_store.data.engagement.engagement_distribution.reposts
+							.length
+					}
 				</dd>
 			</div>
 
@@ -89,8 +95,11 @@
 					</span>
 				</dd>
 				<dd class="stat-desc">
-					Total: {user_store.data.engagement.engagement_distribution
-						.replies.length}
+					Total:
+					{
+						user_store.data.engagement.engagement_distribution.replies
+							.length
+					}
 				</dd>
 			</div>
 		</dl>

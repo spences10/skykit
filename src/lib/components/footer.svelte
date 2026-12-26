@@ -8,9 +8,11 @@
 			class="mt-8 flex flex-col items-center justify-center gap-2 border-t border-base-300 pt-8 text-center text-sm text-base-content/60"
 		>
 			<p class="flex items-center gap-2">
-				Made with <Heart
+				Made with
+				<Heart
 					class="h-4 w-4 fill-current text-primary hover:text-secondary"
-				/> by
+				/>
+				by
 				<a
 					href="https://scottspence.com"
 					target="_blank"
@@ -20,9 +22,7 @@
 					Scott Spence
 				</a>
 			</p>
-			<p>
-				© {new Date().getFullYear()} SkyKit.
-			</p>
+			<p>© {new Date().getFullYear()} SkyKit.</p>
 		</div>
 	</div>
 </footer>

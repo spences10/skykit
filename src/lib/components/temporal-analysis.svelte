@@ -36,14 +36,21 @@
 					</div>
 				</h2>
 
-				{#if user_store.data.temporal.posting_frequency.date_range.from && user_store.data.temporal.posting_frequency.date_range.to}
+				{#if
+					user_store.data.temporal.posting_frequency.date_range
+						.from &&
+					user_store.data.temporal.posting_frequency.date_range.to
+				}
 					<div
 						class="tooltip tooltip-right cursor-pointer"
 						data-tip={date_range_tooltip}
 					>
 						<span class="badge badge-sm">
-							{user_store.data.temporal.posting_frequency.date_range
-								.total_days} days
+							{
+								user_store.data.temporal.posting_frequency.date_range
+									.total_days
+							}
+							days
 						</span>
 					</div>
 				{/if}

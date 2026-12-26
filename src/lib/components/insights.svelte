@@ -64,7 +64,9 @@
 					</div>
 				</header>
 				<ul class="flex flex-wrap gap-2" role="list">
-					{#each user_store.data.account_classification as classification}
+					{#each
+						user_store.data.account_classification as classification
+					}
 						<li
 							class="tooltip badge cursor-pointer badge-lg badge-primary"
 							data-tip={get_classification_description(
@@ -95,7 +97,9 @@
 						</header>
 						{#if user_store.data.behavioural_insights}
 							<ul class="space-y-2" role="list">
-								{#each user_store.data.behavioural_insights as insight}
+								{#each
+									user_store.data.behavioural_insights as insight
+								}
 									<li class="alert py-2 alert-info">
 										{insight}
 									</li>
@@ -122,7 +126,10 @@
 						</header>
 						{#if user_store.data.content_strategy_suggestions}
 							<ul class="space-y-2" role="list">
-								{#each user_store.data.content_strategy_suggestions as suggestion}
+								{#each
+									user_store.data
+										.content_strategy_suggestions as suggestion
+								}
 									<li class="alert py-2 alert-success">
 										{suggestion}
 									</li>

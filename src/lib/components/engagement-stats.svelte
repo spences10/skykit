@@ -27,8 +27,11 @@
 						data-tip={`Analysis from ${new Date(user_store.data.temporal.posting_frequency.date_range.from).toLocaleDateString()} to ${new Date(user_store.data.temporal.posting_frequency.date_range.to).toLocaleDateString()}`}
 					>
 						<span class="badge badge-sm">
-							{user_store.data.temporal.posting_frequency.date_range
-								.total_days} days
+							{
+								user_store.data.temporal.posting_frequency.date_range
+									.total_days
+							}
+							days
 						</span>
 					</div>
 				{/if}

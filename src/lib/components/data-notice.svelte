@@ -83,7 +83,8 @@
 		<div class="alert alert-info">
 			<Info class="h-4 w-4" />
 			<span>
-				Analysis is based on {format_display_number(analysed_posts)} posts
+				Analysis is based on
+				{format_display_number(analysed_posts)} posts
 				{#if date_range}
 					from {date_range}
 				{/if}
