@@ -29,9 +29,9 @@
 	},
 	"devDependencies": {
 		"@atproto/api": "^0.34.0",
-		"@fontsource-variable/manrope": "^5.2.8",
-		"@fontsource-variable/playpen-sans": "^5.2.9",
-		"@fontsource-variable/victor-mono": "^5.2.8",
+		"@fontsource-variable/manrope": "^6.0.0",
+		"@fontsource-variable/playpen-sans": "^6.0.0",
+		"@fontsource-variable/victor-mono": "^6.0.0",
 		"@lucide/svelte": "^1.66.0",
 		"@playwright/test": "1.66.1",
 		"@sveltejs/adapter-node": "6.0.8",
