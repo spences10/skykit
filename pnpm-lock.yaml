@@ -207,7 +207,7 @@ importers:
         version: 6.0.0
       '@fontsource-variable/victor-mono':
         specifier: ^6.0.0
-        version: 6.0.0
+        version: 6.0.1
       '@lucide/svelte':
         specifier: ^1.66.0
         version: 1.96.0(svelte@5.63.0)
@@ -335,8 +335,8 @@ packages:
   '@fontsource-variable/playpen-sans@6.0.0':
     resolution: {integrity: sha512-TqRjltaVUo/qPjA/Un/lN9xbx7Cw23+KIUKyUt6Q0HTpVY9VUY1jTcX6Um2NmhZSz3DnFUefoUpPkKEnV9BMsw==}
 
-  '@fontsource-variable/victor-mono@6.0.0':
-    resolution: {integrity: sha512-sVOHXtSwt6RlHiLO6mZwPHRTalmP3EFWsm6xsS2YLLSGkFqpGGyfUOIz/pGwKm953Ku2dhXJ0A47Uiqs8AO/5A==}
+  '@fontsource-variable/victor-mono@6.0.1':
+    resolution: {integrity: sha512-/uYgt3MbjiPidyQcoboQALzR1j+gvaTzh2sq5c203KXdl9WYoJCuW55ZzqZeXUOoDVYelRKxulDhcku6vRxAzQ==}
 
   '@fontsource/manrope@5.3.2':
     resolution: {integrity: sha512-XoKwTV3pk08nYlKOwqAIbKeqVUvAy5pmnZU2QzV4L7Jg1V9oyhGeXK23/+OeW80BEdmssChwp+uw1Tl2FGtJDQ==}
@@ -1878,7 +1878,7 @@ snapshots:
 
   '@fontsource-variable/playpen-sans@6.0.0': {}
 
-  '@fontsource-variable/victor-mono@6.0.0': {}
+  '@fontsource-variable/victor-mono@6.0.1': {}
 
   '@fontsource/manrope@5.3.2': {}
 
